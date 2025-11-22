@@ -1,0 +1,9 @@
+calcNumericoGUI\metodos\gauss\GaussianPartialPivot.class
+calcNumericoGUI\metodos\gauss\GaussSeidel.class
+calcNumericoGUI\metodos\MatrixUtils.class
+calcNumericoGUI\metodos\gauss\GaussianCompletePivot.class
+calcNumericoGUI\metodos\gauss\Cholesky.class
+calcNumericoGUI\metodos\gauss\LU.class
+calcNumericoGUI\metodos\gauss\GaussianElimination.class
+calcNumericoGUI\metodos\SolverResult.class
+calcNumericoGUI\metodos\gauss\Jacobi.class

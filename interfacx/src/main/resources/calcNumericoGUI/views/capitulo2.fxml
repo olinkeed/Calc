@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="calcNumericoGUI.controllers.Capitulo2Controller"
+            prefWidth="900" prefHeight="700">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <Button text="Voltar" onAction="#voltar" />
+            <Label text="Capítulo 2 - Execução de Métodos" style="-fx-font-size:16px; -fx-font-weight:bold;" />
+        </HBox>
+    </top>
+
+    <center>
+        <SplitPane orientation="VERTICAL">
+            <AnchorPane>
+                <Label text="Entrada (mesmo formato do arquivo txt):" layoutX="10" layoutY="10"/>
+                <TextArea fx:id="entradaTextArea" layoutX="10" layoutY="35" prefWidth="860" prefHeight="240"
+                          wrapText="true" promptText="Exemplo:
+funcao: e^(-x^2)-cos(x)
+fi: cos(x)-e^(-x^2) + x
+a: 1
+b: 2
+delta: 0.001
+n: 50" />
+                <HBox spacing="10" layoutX="10" layoutY="285">
+                    <Button text="Executar métodos" onAction="#executarMetodos" />
+                    <Button text="Limpar Entrada" onAction="#limparEntrada" />
+                    <Button text="Limpar Saída" onAction="#limparSaida" />
+                </HBox>
+            </AnchorPane>
+
+            <AnchorPane>
+                <Label text="Saída (relatório):" layoutX="10" layoutY="10"/>
+                <TextArea fx:id="saidaTextArea" layoutX="10" layoutY="35" prefWidth="860" prefHeight="300"
+                          wrapText="false" editable="false" />
+            </AnchorPane>
+        </SplitPane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_RIGHT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <Label text="Todos os métodos executados: Bisseção, Regula Falsi, Secante, Newton, MIL" />
+        </HBox>
+    </bottom>
+</BorderPane>
